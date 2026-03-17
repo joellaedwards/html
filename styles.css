@@ -1,0 +1,39 @@
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 20px;
+}
+
+header {
+    background-color: hotpink;
+}
+
+h2 {
+    background-color: pink;
+}
+
+h3 {
+    font-weight: normal;
+}
+
+footer {
+    background-color: hotpink
+}
+
+.fav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+
+.fav-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.fav-img {
+    margin-right: 40px;
+    margin-top: 10px;
+    width: 250px;
+}
